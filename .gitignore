@@ -1,0 +1,26 @@
+# Node modules
+node_modules/
+
+# Expo / React Native build files
+.expo/
+.expo-shared/
+
+# Yarn / NPM logs
+yarn-error.log
+npm-debug.log*
+package-lock.json
+yarn.lock
+
+# iOS / Android build outputs
+ios/build/
+android/build/
+
+# VSCode settings
+.vscode/
+
+# Misc
+.DS_Store
+*.log
+
+# Ignore local environment files if any
+.env
